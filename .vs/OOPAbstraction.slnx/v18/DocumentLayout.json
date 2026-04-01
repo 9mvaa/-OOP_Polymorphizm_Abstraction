@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|c:\\users\\gulay\\onedrive\\desktop\\oopabstraction\\oopabstraction\\controllers\\productcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|solutionrelative:oopabstraction\\controllers\\productcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|c:\\users\\gulay\\onedrive\\desktop\\oopabstraction\\oopabstraction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|solutionrelative:oopabstraction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|c:\\users\\gulay\\onedrive\\desktop\\oopabstraction\\oopabstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8C39C1-119C-8AB0-6488-886AABF24228}|OOPAbstraction\\OOPAbstraction.csproj|solutionrelative:oopabstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Controllers\\ProductControllers.cs",
+              "RelativeDocumentMoniker": "OOPAbstraction\\Controllers\\ProductControllers.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Controllers\\ProductControllers.cs",
+              "RelativeToolTip": "OOPAbstraction\\Controllers\\ProductControllers.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:24:26.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OOPAbstraction\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OOPAbstraction\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:18:45.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Program.cs",
+              "RelativeDocumentMoniker": "OOPAbstraction\\Program.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\OOPAbstraction\\OOPAbstraction\\Program.cs",
+              "RelativeToolTip": "OOPAbstraction\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:06:47.274Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

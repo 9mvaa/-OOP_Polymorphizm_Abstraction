@@ -1,0 +1,14 @@
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\bin\Debug\net10.0\OOPAbstraction.exe
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\bin\Debug\net10.0\OOPAbstraction.deps.json
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\bin\Debug\net10.0\OOPAbstraction.runtimeconfig.json
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\bin\Debug\net10.0\OOPAbstraction.dll
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\bin\Debug\net10.0\OOPAbstraction.pdb
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.AssemblyInfoInputs.cache
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.AssemblyInfo.cs
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.csproj.CoreCompileInputs.cache
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.dll
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\refint\OOPAbstraction.dll
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.pdb
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\OOPAbstraction.genruntimeconfig.cache
+C:\Users\Gulay\OneDrive\Desktop\OOPAbstraction\OOPAbstraction\obj\Debug\net10.0\ref\OOPAbstraction.dll
